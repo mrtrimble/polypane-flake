@@ -2,13 +2,13 @@
 
 let
   pname = "polypane";
-  version = "31.0.0";
+  version = "32.0.0";
 
   src = fetchurl {
     url =
       "https://github.com/firstversionist/${pname}/releases/download/v${version}/${pname}-${version}.AppImage";
     name = "${pname}-${version}.AppImage";
-    sha256 = "0gckqrfajhvvfhpmm1rcg46lghdzjm1wxz2x0cpc1j80vblrqqkx";
+    sha256 = "044wigdil454dsg1lpmvwp7rq5rwrgpggvcq9p8smyfgcbiw8hl7";
   };
 
   appimageContents = appimageTools.extractType2 { inherit pname src version; };
